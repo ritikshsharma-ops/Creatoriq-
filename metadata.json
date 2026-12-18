@@ -1,0 +1,6 @@
+{
+  "name": "CREATORIQ",
+  "description": "CREATORIQ — Grow Smarter. Create Better. Creator-focused social media analytics and decision-support platform for small and emerging content creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
